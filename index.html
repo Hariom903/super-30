@@ -1,0 +1,1720 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SUPER-30 COACHING CLASSES | Zirapur</title>
+    <!-- Font Awesome CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <!-- Google Fonts: Poppins -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+    <style>
+        /* ===== RESET & VARIABLES ===== */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary: #1E1B4B;
+            --primary-dark: #0F0C2D;
+            --secondary: #F97316;
+            --secondary-light: #FB923C;
+            --accent: #F59E0B;
+            --white: #FFFFFF;
+            --light: #F8FAFC;
+            --gray: #64748B;
+            --dark: #0F172A;
+            --shadow: 0 10px 40px rgba(0, 0, 0, 0.08);
+            --shadow-hover: 0 20px 60px rgba(0, 0, 0, 0.12);
+            --radius: 16px;
+            --transition: all 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: var(--white);
+            color: var(--dark);
+            line-height: 1.7;
+            overflow-x: hidden;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        ul {
+            list-style: none;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        /* ===== BUTTONS ===== */
+        .btn-primary {
+            display: inline-block;
+            background: var(--secondary);
+            color: var(--white);
+            padding: 14px 38px;
+            border-radius: 50px;
+            font-weight: 600;
+            font-size: 1rem;
+            border: none;
+            cursor: pointer;
+            transition: var(--transition);
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            box-shadow: 0 4px 20px rgba(249, 115, 22, 0.4);
+        }
+
+        .btn-primary:hover {
+            background: var(--secondary-light);
+            transform: translateY(-3px);
+            box-shadow: 0 8px 30px rgba(249, 115, 22, 0.5);
+        }
+
+        .btn-outline {
+            display: inline-block;
+            background: transparent;
+            color: var(--white);
+            padding: 13px 38px;
+            border-radius: 50px;
+            font-weight: 600;
+            font-size: 1rem;
+            border: 2px solid var(--white);
+            cursor: pointer;
+            transition: var(--transition);
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .btn-outline:hover {
+            background: var(--white);
+            color: var(--primary);
+            transform: translateY(-3px);
+        }
+
+        /* ===== SECTION TITLES ===== */
+        .section-badge {
+            display: inline-block;
+            background: rgba(249, 115, 22, 0.12);
+            color: var(--secondary);
+            padding: 6px 20px;
+            border-radius: 50px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            margin-bottom: 12px;
+        }
+
+        .section-title {
+            font-size: 2.6rem;
+            font-weight: 800;
+            color: var(--primary);
+            line-height: 1.2;
+            margin-bottom: 16px;
+        }
+
+        .section-title span {
+            color: var(--secondary);
+        }
+
+        .section-subtitle {
+            color: var(--gray);
+            font-size: 1.05rem;
+            max-width: 640px;
+            margin: 0 auto 40px auto;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 56px;
+        }
+
+        /* ===== NAVBAR ===== */
+        .navbar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 1000;
+            padding: 16px 0;
+            transition: var(--transition);
+            background: transparent;
+        }
+
+        .navbar.scrolled {
+            background: var(--primary-dark);
+            padding: 10px 0;
+            box-shadow: 0 4px 30px rgba(0, 0, 0, 0.3);
+        }
+
+        .navbar .container {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .nav-logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .nav-logo .logo-icon {
+            width: 48px;
+            height: 48px;
+            background: var(--secondary);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.2rem;
+            font-weight: 900;
+            color: var(--white);
+            flex-shrink: 0;
+        }
+
+        .nav-logo .logo-text {
+            color: var(--white);
+            font-weight: 700;
+            font-size: 1.1rem;
+            line-height: 1.2;
+        }
+
+        .nav-logo .logo-text small {
+            display: block;
+            font-weight: 400;
+            font-size: 0.65rem;
+            opacity: 0.8;
+            letter-spacing: 1px;
+        }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 32px;
+        }
+
+        .nav-links a {
+            color: rgba(255, 255, 255, 0.85);
+            font-weight: 500;
+            font-size: 0.95rem;
+            transition: var(--transition);
+            position: relative;
+            padding: 4px 0;
+        }
+
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: -2px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--secondary);
+            transition: var(--transition);
+        }
+
+        .nav-links a:hover {
+            color: var(--white);
+        }
+        .nav-links a:hover::after {
+            width: 100%;
+        }
+        .nav-links a.active {
+            color: var(--white);
+        }
+        .nav-links a.active::after {
+            width: 100%;
+        }
+
+        .nav-cta {
+            background: var(--secondary);
+            color: var(--white);
+            padding: 10px 28px;
+            border-radius: 50px;
+            font-weight: 600;
+            font-size: 0.85rem;
+            transition: var(--transition);
+            border: none;
+            cursor: pointer;
+        }
+
+        .nav-cta:hover {
+            background: var(--secondary-light);
+            transform: translateY(-2px);
+        }
+
+        .hamburger {
+            display: none;
+            flex-direction: column;
+            gap: 5px;
+            cursor: pointer;
+            padding: 4px;
+            background: none;
+            border: none;
+        }
+
+        .hamburger span {
+            display: block;
+            width: 28px;
+            height: 3px;
+            background: var(--white);
+            border-radius: 3px;
+            transition: var(--transition);
+        }
+
+        .hamburger.active span:nth-child(1) {
+            transform: rotate(45deg) translate(6px, 6px);
+        }
+        .hamburger.active span:nth-child(2) {
+            opacity: 0;
+        }
+        .hamburger.active span:nth-child(3) {
+            transform: rotate(-45deg) translate(6px, -6px);
+        }
+
+        /* ===== HERO ===== */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            background: linear-gradient(135deg, var(--primary-dark) 0%, var(--primary) 50%, #2D2A5E 100%);
+            position: relative;
+            overflow: hidden;
+            padding: 120px 0 80px;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: -40%;
+            right: -20%;
+            width: 70%;
+            height: 150%;
+            background: radial-gradient(ellipse, rgba(249, 115, 22, 0.15) 0%, transparent 70%);
+            pointer-events: none;
+        }
+
+        .hero::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            height: 120px;
+            background: linear-gradient(to top, var(--white), transparent);
+            pointer-events: none;
+        }
+
+        .hero .container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+            position: relative;
+            z-index: 2;
+        }
+
+        .hero-content {
+            color: var(--white);
+        }
+
+        .hero-badge {
+            display: inline-block;
+            background: rgba(245, 158, 11, 0.18);
+            color: var(--accent);
+            padding: 8px 24px;
+            border-radius: 50px;
+            font-size: 0.8rem;
+            font-weight: 700;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            margin-bottom: 20px;
+            border: 1px solid rgba(245, 158, 11, 0.25);
+        }
+
+        .hero-content h1 {
+            font-size: 3.2rem;
+            font-weight: 900;
+            line-height: 1.2;
+            margin-bottom: 16px;
+        }
+
+        .hero-content h1 span {
+            color: var(--accent);
+        }
+
+        .hero-content .tagline {
+            font-size: 1.4rem;
+            font-weight: 500;
+            font-style: italic;
+            opacity: 0.9;
+            margin-bottom: 8px;
+            color: var(--secondary-light);
+        }
+
+        .hero-content p {
+            font-size: 1.1rem;
+            opacity: 0.9;
+            max-width: 520px;
+            margin-bottom: 32px;
+            line-height: 1.8;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 16px;
+            flex-wrap: wrap;
+        }
+
+        .hero-stats {
+            display: flex;
+            gap: 40px;
+            margin-top: 40px;
+            padding-top: 32px;
+            border-top: 1px solid rgba(255, 255, 255, 0.12);
+        }
+
+        .hero-stats .stat h3 {
+            font-size: 2.4rem;
+            font-weight: 800;
+            color: var(--accent);
+        }
+        .hero-stats .stat p {
+            font-size: 0.85rem;
+            opacity: 0.7;
+            margin: 0;
+        }
+
+        .hero-card {
+            background: rgba(255, 255, 255, 0.06);
+            backdrop-filter: blur(20px);
+            border-radius: var(--radius);
+            padding: 36px 32px;
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            box-shadow: 0 30px 80px rgba(0, 0, 0, 0.3);
+        }
+
+        .hero-card .card-title {
+            color: var(--white);
+            font-size: 1.2rem;
+            font-weight: 700;
+            margin-bottom: 4px;
+        }
+
+        .hero-card .card-highlight {
+            color: var(--accent);
+            font-size: 1.6rem;
+            font-weight: 800;
+            margin-bottom: 4px;
+        }
+
+        .hero-card .card-sub {
+            color: rgba(255, 255, 255, 0.6);
+            font-size: 0.9rem;
+            margin-bottom: 20px;
+        }
+
+        .hero-card .feature-list {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .hero-card .feature-list li {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            color: rgba(255, 255, 255, 0.85);
+            font-size: 0.95rem;
+        }
+
+        .hero-card .feature-list li i {
+            color: var(--secondary);
+            font-size: 1rem;
+            width: 20px;
+            text-align: center;
+        }
+
+        .hero-card .card-cta {
+            margin-top: 28px;
+        }
+
+        /* ===== ABOUT / ACHIEVEMENTS ===== */
+        .about {
+            padding: 100px 0;
+            background: var(--white);
+        }
+
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+        }
+
+        .about-image {
+            background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+            border-radius: var(--radius);
+            padding: 50px 40px;
+            color: var(--white);
+            position: relative;
+            min-height: 320px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            box-shadow: var(--shadow);
+        }
+
+        .about-image .big-icon {
+            font-size: 6rem;
+            color: rgba(255, 255, 255, 0.06);
+            position: absolute;
+            right: 10px;
+            bottom: 10px;
+        }
+
+        .about-image h3 {
+            font-size: 2.6rem;
+            font-weight: 800;
+            line-height: 1.2;
+        }
+
+        .about-image h3 span {
+            color: var(--accent);
+        }
+
+        .about-image .seven-years {
+            font-size: 1.2rem;
+            font-weight: 600;
+            color: var(--secondary-light);
+            margin-top: 8px;
+        }
+
+        .about-image .floating-badge {
+            position: absolute;
+            background: var(--secondary);
+            color: var(--white);
+            padding: 12px 24px;
+            border-radius: var(--radius);
+            font-weight: 700;
+            bottom: 30px;
+            right: 30px;
+            box-shadow: 0 8px 30px rgba(249, 115, 22, 0.4);
+        }
+
+        .about-image .floating-badge small {
+            display: block;
+            font-weight: 400;
+            font-size: 0.7rem;
+            opacity: 0.9;
+        }
+
+        .about-text h2 {
+            font-size: 2.4rem;
+            font-weight: 800;
+            color: var(--primary);
+            margin-bottom: 16px;
+        }
+
+        .about-text h2 span {
+            color: var(--secondary);
+        }
+
+        .about-text p {
+            color: var(--gray);
+            margin-bottom: 16px;
+            font-size: 1rem;
+        }
+
+        .about-features {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 12px 24px;
+            margin: 24px 0 32px;
+        }
+
+        .about-features .feat {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            font-weight: 500;
+            font-size: 0.95rem;
+        }
+
+        .about-features .feat i {
+            color: var(--secondary);
+            font-size: 1.1rem;
+            width: 24px;
+            text-align: center;
+        }
+
+        /* ===== TOPPERS / RESULTS ===== */
+        .toppers {
+            padding: 100px 0;
+            background: var(--light);
+        }
+
+        .topper-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 20px;
+        }
+
+        .topper-card {
+            background: var(--white);
+            border-radius: var(--radius);
+            padding: 20px 16px;
+            text-align: center;
+            transition: var(--transition);
+            border: 1px solid rgba(0, 0, 0, 0.04);
+            box-shadow: var(--shadow);
+            position: relative;
+        }
+
+        .topper-card:hover {
+            transform: translateY(-6px);
+            box-shadow: var(--shadow-hover);
+            border-color: var(--secondary);
+        }
+
+        .topper-card .percent {
+            font-size: 2.2rem;
+            font-weight: 900;
+            color: var(--secondary);
+            line-height: 1.2;
+        }
+
+        .topper-card .percent small {
+            font-size: 1.2rem;
+            font-weight: 600;
+        }
+
+        .topper-card .name {
+            font-weight: 600;
+            color: var(--primary);
+            font-size: 0.95rem;
+            margin-top: 4px;
+        }
+
+        .topper-card .tag {
+            font-size: 0.65rem;
+            font-weight: 600;
+            color: var(--white);
+            background: var(--accent);
+            display: inline-block;
+            padding: 2px 12px;
+            border-radius: 50px;
+            margin-top: 4px;
+        }
+
+        .topper-card.gold {
+            background: linear-gradient(145deg, #FFF9E6, #FFF3CD);
+            border: 2px solid var(--accent);
+            box-shadow: 0 8px 30px rgba(245, 158, 11, 0.2);
+        }
+
+        .topper-card.gold .percent {
+            color: #B45309;
+        }
+
+        .topper-card.gold .name {
+            color: #78350F;
+        }
+
+        .topper-card.gold .tag {
+            background: #B45309;
+        }
+
+        .topper-card.silver {
+            background: linear-gradient(145deg, #F8FAFC, #E2E8F0);
+            border: 2px solid #94A3B8;
+        }
+
+        .topper-card.silver .percent {
+            color: #334155;
+        }
+
+        /* ===== FEATURES / WHY US ===== */
+        .features {
+            padding: 100px 0;
+            background: var(--white);
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+        }
+
+        .feature-card {
+            background: var(--light);
+            border-radius: var(--radius);
+            padding: 36px 28px;
+            transition: var(--transition);
+            border: 1px solid rgba(0, 0, 0, 0.04);
+            text-align: center;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-6px);
+            box-shadow: var(--shadow-hover);
+            background: var(--white);
+        }
+
+        .feature-card .icon {
+            width: 70px;
+            height: 70px;
+            background: rgba(249, 115, 22, 0.1);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            color: var(--secondary);
+            margin: 0 auto 18px;
+        }
+
+        .feature-card h3 {
+            font-size: 1.2rem;
+            font-weight: 700;
+            color: var(--primary);
+            margin-bottom: 8px;
+        }
+
+        .feature-card p {
+            color: var(--gray);
+            font-size: 0.95rem;
+        }
+
+        /* ===== DIRECTORS ===== */
+        .directors {
+            padding: 80px 0;
+            background: var(--primary);
+            color: var(--white);
+        }
+
+        .directors .section-title {
+            color: var(--white);
+        }
+        .directors .section-title span {
+            color: var(--accent);
+        }
+        .directors .section-subtitle {
+            color: rgba(255, 255, 255, 0.7);
+        }
+
+        .directors-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 40px;
+            margin-top: 20px;
+        }
+
+        .director-card {
+            background: rgba(255, 255, 255, 0.06);
+            backdrop-filter: blur(10px);
+            border-radius: var(--radius);
+            padding: 36px 28px;
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            text-align: center;
+            transition: var(--transition);
+        }
+
+        .director-card:hover {
+            background: rgba(255, 255, 255, 0.1);
+            transform: translateY(-4px);
+        }
+
+        .director-card .avatar {
+            width: 80px;
+            height: 80px;
+            background: var(--secondary);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            font-weight: 700;
+            margin: 0 auto 16px;
+            color: var(--white);
+        }
+
+        .director-card h3 {
+            font-size: 1.3rem;
+            font-weight: 700;
+            margin-bottom: 4px;
+        }
+
+        .director-card .qualification {
+            font-size: 0.85rem;
+            color: var(--accent);
+            font-weight: 500;
+        }
+
+        .director-card .phone {
+            display: flex;
+            justify-content: center;
+            gap: 16px;
+            margin-top: 12px;
+            flex-wrap: wrap;
+        }
+
+        .director-card .phone a {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 6px 16px;
+            border-radius: 50px;
+            font-size: 0.85rem;
+            color: var(--white);
+            transition: var(--transition);
+        }
+
+        .director-card .phone a:hover {
+            background: var(--secondary);
+        }
+
+        /* ===== CONTACT ===== */
+        .contact {
+            padding: 100px 0;
+            background: var(--light);
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: start;
+        }
+
+        .contact-info h2 {
+            font-size: 2.2rem;
+            font-weight: 800;
+            color: var(--primary);
+            margin-bottom: 16px;
+        }
+        .contact-info h2 span {
+            color: var(--secondary);
+        }
+        .contact-info p {
+            color: var(--gray);
+            margin-bottom: 32px;
+        }
+
+        .contact-detail {
+            display: flex;
+            align-items: flex-start;
+            gap: 16px;
+            margin-bottom: 20px;
+        }
+
+        .contact-detail .icon {
+            width: 48px;
+            height: 48px;
+            background: rgba(249, 115, 22, 0.1);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--secondary);
+            font-size: 1.2rem;
+            flex-shrink: 0;
+        }
+
+        .contact-detail .text h4 {
+            font-weight: 600;
+            color: var(--primary);
+            font-size: 1rem;
+        }
+        .contact-detail .text p {
+            color: var(--gray);
+            margin: 0;
+            font-size: 0.95rem;
+        }
+
+        .contact-social {
+            display: flex;
+            gap: 14px;
+            margin-top: 24px;
+        }
+
+        .contact-social a {
+            width: 44px;
+            height: 44px;
+            border-radius: 50%;
+            background: var(--white);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--primary);
+            transition: var(--transition);
+            font-size: 1.1rem;
+            box-shadow: var(--shadow);
+        }
+
+        .contact-social a:hover {
+            background: var(--secondary);
+            color: var(--white);
+            transform: translateY(-3px);
+        }
+
+        .contact-form {
+            background: var(--white);
+            padding: 40px;
+            border-radius: var(--radius);
+            box-shadow: var(--shadow);
+        }
+
+        .contact-form h3 {
+            font-size: 1.4rem;
+            font-weight: 700;
+            color: var(--primary);
+            margin-bottom: 8px;
+        }
+        .contact-form p {
+            color: var(--gray);
+            margin-bottom: 24px;
+            font-size: 0.95rem;
+        }
+
+        .contact-form .form-group {
+            margin-bottom: 18px;
+        }
+        .contact-form .form-group label {
+            display: block;
+            font-weight: 500;
+            font-size: 0.9rem;
+            color: var(--primary);
+            margin-bottom: 4px;
+        }
+        .contact-form .form-group input,
+        .contact-form .form-group textarea {
+            width: 100%;
+            padding: 14px 18px;
+            border: 2px solid rgba(0, 0, 0, 0.06);
+            border-radius: 8px;
+            font-family: inherit;
+            font-size: 0.95rem;
+            transition: var(--transition);
+            background: var(--light);
+            outline: none;
+        }
+        .contact-form .form-group input:focus,
+        .contact-form .form-group textarea:focus {
+            border-color: var(--secondary);
+            box-shadow: 0 0 0 4px rgba(249, 115, 22, 0.1);
+        }
+        .contact-form .form-group textarea {
+            resize: vertical;
+            min-height: 120px;
+        }
+        .contact-form .btn-primary {
+            width: 100%;
+            text-align: center;
+        }
+
+        /* ===== FOOTER ===== */
+        .footer {
+            background: var(--primary-dark);
+            color: rgba(255, 255, 255, 0.7);
+            padding: 60px 0 30px;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr 1fr;
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+
+        .footer-brand h3 {
+            font-size: 1.4rem;
+            font-weight: 700;
+            color: var(--white);
+            margin-bottom: 8px;
+        }
+        .footer-brand h3 span {
+            color: var(--secondary);
+        }
+        .footer-brand p {
+            font-size: 0.95rem;
+            max-width: 300px;
+        }
+
+        .footer h4 {
+            color: var(--white);
+            font-weight: 600;
+            font-size: 1rem;
+            margin-bottom: 16px;
+        }
+
+        .footer ul li {
+            margin-bottom: 8px;
+        }
+        .footer ul li a {
+            font-size: 0.9rem;
+            transition: var(--transition);
+        }
+        .footer ul li a:hover {
+            color: var(--secondary);
+            padding-left: 4px;
+        }
+
+        .footer-bottom {
+            border-top: 1px solid rgba(255, 255, 255, 0.08);
+            padding-top: 24px;
+            text-align: center;
+            font-size: 0.85rem;
+        }
+        .footer-bottom span {
+            color: var(--secondary);
+        }
+
+        /* ===== FLOATING WHATSAPP ===== */
+        .whatsapp-float {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            z-index: 999;
+            width: 60px;
+            height: 60px;
+            background: #25D366;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--white);
+            font-size: 2rem;
+            box-shadow: 0 4px 30px rgba(37, 211, 102, 0.4);
+            transition: var(--transition);
+            animation: pulse-whatsapp 2s infinite;
+        }
+
+        .whatsapp-float:hover {
+            transform: scale(1.1);
+            box-shadow: 0 8px 40px rgba(37, 211, 102, 0.6);
+        }
+
+        @keyframes pulse-whatsapp {
+            0%,
+            100% {
+                box-shadow: 0 4px 30px rgba(37, 211, 102, 0.4);
+            }
+            50% {
+                box-shadow: 0 4px 50px rgba(37, 211, 102, 0.7);
+            }
+        }
+
+        /* ===== RESPONSIVE ===== */
+        @media (max-width: 992px) {
+            .hero .container {
+                grid-template-columns: 1fr;
+                gap: 40px;
+                text-align: center;
+            }
+            .hero-content p {
+                margin: 0 auto 32px;
+            }
+            .hero-buttons {
+                justify-content: center;
+            }
+            .hero-stats {
+                justify-content: center;
+            }
+            .hero-card {
+                max-width: 500px;
+                margin: 0 auto;
+            }
+            .about-grid {
+                grid-template-columns: 1fr;
+            }
+            .contact-grid {
+                grid-template-columns: 1fr;
+            }
+            .footer-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+            .section-title {
+                font-size: 2rem;
+            }
+            .hero-content h1 {
+                font-size: 2.6rem;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .nav-links {
+                position: fixed;
+                top: 0;
+                right: -100%;
+                width: 280px;
+                height: 100vh;
+                background: var(--primary-dark);
+                flex-direction: column;
+                padding: 80px 32px 40px;
+                gap: 20px;
+                transition: var(--transition);
+                box-shadow: -10px 0 40px rgba(0, 0, 0, 0.3);
+                align-items: flex-start;
+                overflow-y: auto;
+            }
+            .nav-links.open {
+                right: 0;
+            }
+            .nav-links a {
+                font-size: 1.1rem;
+            }
+            .nav-cta {
+                display: none;
+            }
+            .hamburger {
+                display: flex;
+                z-index: 1001;
+            }
+
+            .hero-content h1 {
+                font-size: 2rem;
+            }
+            .hero-stats {
+                gap: 20px;
+                flex-wrap: wrap;
+            }
+            .hero-stats .stat h3 {
+                font-size: 1.6rem;
+            }
+
+            .about-features {
+                grid-template-columns: 1fr;
+            }
+            .topper-grid {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 12px;
+            }
+            .topper-card .percent {
+                font-size: 1.8rem;
+            }
+            .features-grid {
+                grid-template-columns: 1fr;
+            }
+            .directors-grid {
+                grid-template-columns: 1fr;
+            }
+            .footer-grid {
+                grid-template-columns: 1fr;
+                gap: 30px;
+            }
+            .contact-form {
+                padding: 24px;
+            }
+            .section-title {
+                font-size: 1.6rem;
+            }
+            .hero-card .card-highlight {
+                font-size: 1.3rem;
+            }
+            .about-image h3 {
+                font-size: 2rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .container {
+                padding: 0 16px;
+            }
+            .hero-content h1 {
+                font-size: 1.6rem;
+            }
+            .hero-buttons {
+                flex-direction: column;
+                align-items: center;
+            }
+            .btn-primary,
+            .btn-outline {
+                width: 100%;
+                text-align: center;
+            }
+            .topper-grid {
+                grid-template-columns: 1fr 1fr;
+                gap: 10px;
+            }
+            .topper-card {
+                padding: 12px 8px;
+            }
+            .topper-card .percent {
+                font-size: 1.5rem;
+            }
+            .hero-card {
+                padding: 24px 16px;
+            }
+            .about-image {
+                padding: 30px 20px;
+            }
+            .about-image .floating-badge {
+                position: relative;
+                bottom: auto;
+                right: auto;
+                margin-top: 16px;
+                display: inline-block;
+                width: fit-content;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ===== NAVBAR ===== -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <a href="#" class="nav-logo">
+                <div class="logo-icon">S30</div>
+                <div class="logo-text">
+                    SUPER-30
+                    <small>Coaching Classes, Zirapur</small>
+                </div>
+            </a>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#toppers">Toppers</a></li>
+                <li><a href="#features">Features</a></li>
+                <li><a href="#directors">Team</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <button class="nav-cta" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">
+                <i class="fas fa-phone-alt" style="margin-right:8px;"></i> Enroll Now
+            </button>
+
+            <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- ===== HERO ===== -->
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <i class="fas fa-trophy" style="margin-right:6px;"></i> 7 Years • 100% Results
+                </div>
+                <div class="tagline">"सफलता का रहस्य ही, उद्देश्य की निरंतरता है..."</div>
+                <h1>SUPER-30 <span>Coaching</span> Classes</h1>
+                <p>
+                    Zirapur दक्षेत्र में लगातार 7 वर्षों से शत् प्रतिशत परीक्षा परिणाम देने वाली कोचिंग।
+                    कक्षा 8वीं से 12वीं तक सभी विषय (हिंदी व अंग्रेजी माध्यम) • MP & CBSE Board
+                </p>
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn-primary">
+                        <i class="fas fa-user-plus" style="margin-right:8px;"></i> प्रवेश लें
+                    </a>
+                    <a href="#toppers" class="btn-outline">
+                        <i class="fas fa-star" style="margin-right:8px;"></i> देखें रिजल्ट
+                    </a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <h3>7+</h3>
+                        <p>Years of Excellence</p>
+                    </div>
+                    <div class="stat">
+                        <h3>98.4%</h3>
+                        <p>State Topper</p>
+                    </div>
+                    <div class="stat">
+                        <h3>30+</h3>
+                        <p>Top Performers</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-card">
+                <div class="card-title">
+                    <i class="fas fa-calendar-check" style="color:var(--accent);margin-right:8px;"></i>
+                    प्रवेश प्रारम्भ
+                </div>
+                <div class="card-highlight">New Batch Starting Soon</div>
+                <div class="card-sub">कक्षा 8वी से 12वी तक • MP & CBSE Board</div>
+                <ul class="feature-list">
+                    <li><i class="fas fa-check-circle"></i> न्यूनतम शुल्क में बेहतर शिक्षा</li>
+                    <li><i class="fas fa-check-circle"></i> अनुभवी शिक्षकों द्वारा अध्यापन</li>
+                    <li><i class="fas fa-check-circle"></i> नोट्स सुविधा + साप्ताहिक टेस्ट</li>
+                    <li><i class="fas fa-check-circle"></i> गणित व अंग्रेजी की स्पेशल कक्षाएँ</li>
+                    <li><i class="fas fa-check-circle"></i> सभी विषय के अलग-अलग शिक्षक</li>
+                </ul>
+                <div class="card-cta">
+                    <a href="#contact" class="btn-primary" style="width:100%;text-align:center;">
+                        <i class="fas fa-arrow-right" style="margin-left:8px;"></i> आज ही संपर्क करें
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== ABOUT ===== -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-image">
+                    <div class="big-icon"><i class="fas fa-chart-line"></i></div>
+                    <h3>SUPER-30 <span>Coaching</span></h3>
+                    <div class="seven-years"><i class="fas fa-award" style="color:var(--accent);margin-right:10px;"></i>लगातार 7 वर्षों से शत् प्रतिशत परिणाम</div>
+                    <p style="margin-top:16px;opacity:0.9;font-size:0.95rem;">
+                        कक्षा 8वी से 12वी तक सभी विषय (हिंदी व अंग्रेजी माध्यम) • MP & CBSE Board
+                    </p>
+                    <div class="floating-badge">
+                        <i class="fas fa-users" style="margin-right:8px;"></i> 500+ Successful Students
+                        <small>Trusted since 2019</small>
+                    </div>
+                </div>
+                <div class="about-text">
+                    <div class="section-badge">About Us</div>
+                    <h2>Zirapur की <span>Number-1</span> कोचिंग</h2>
+                    <p>
+                        SUPER-30 COACHING CLASSES, Zirapur दक्षेत्र में शिक्षा का एक प्रतिष्ठित केंद्र है।
+                        हम पिछले 7 वर्षों से 100% परीक्षा परिणाम देकर छात्रों के भविष्य को संवार रहे हैं।
+                    </p>
+                    <p>
+                        हमारा उद्देश्य न्यूनतम शुल्क में उच्चतम गुणवत्ता की शिक्षा प्रदान करना है।
+                        अनुभवी शिक्षकों, साप्ताहिक टेस्ट और विशेष नोट्स सुविधा के साथ, हर छात्र को
+                        व्यक्तिगत ध्यान दिया जाता है।
+                    </p>
+                    <div class="about-features">
+                        <div class="feat"><i class="fas fa-check-circle"></i> 8वी से 12वी</div>
+                        <div class="feat"><i class="fas fa-check-circle"></i> MP & CBSE Board</div>
+                        <div class="feat"><i class="fas fa-check-circle"></i> हिंदी/अंग्रेजी माध्यम</div>
+                        <div class="feat"><i class="fas fa-check-circle"></i> स्पेशल मैथ्स/इंग्लिश</div>
+                        <div class="feat"><i class="fas fa-check-circle"></i> साप्ताहिक टेस्ट</div>
+                        <div class="feat"><i class="fas fa-check-circle"></i> नोट्स सुविधा</div>
+                    </div>
+                    <a href="#contact" class="btn-primary">
+                        <i class="fas fa-phone-alt" style="margin-right:8px;"></i> प्रवेश लें
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== TOPPERS ===== -->
+    <section class="toppers" id="toppers">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-badge">Our Achievements</div>
+                <h2 class="section-title">Class 10th <span>Toppers 2025-26</span></h2>
+                <p class="section-subtitle">
+                    हमारे मेधावी छात्र जिन्होंने अद्वितीय सफलता हासिल की। गर्व है हमें अपने इन सितारों पर।
+                </p>
+            </div>
+
+            <div class="topper-grid" id="topperGrid">
+                <!-- Toppers will be injected by JavaScript -->
+            </div>
+
+            <div style="text-align:center;margin-top:40px;">
+                <span style="background:rgba(249,115,22,0.1);color:var(--secondary);padding:8px 24px;border-radius:50px;font-weight:600;font-size:0.9rem;">
+                    <i class="fas fa-medal" style="margin-right:8px;"></i> 30+ Students scored 80% & above
+                </span>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FEATURES ===== -->
+    <section class="features" id="features">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-badge">Why Choose Us</div>
+                <h2 class="section-title">हमारी <span>विशेषताएँ</span></h2>
+                <p class="section-subtitle">
+                    SUPER-30 कोचिंग में वे सुविधाएँ हैं जो हर छात्र को सफलता की ओर ले जाती हैं।
+                </p>
+            </div>
+
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="icon"><i class="fas fa-rupee-sign"></i></div>
+                    <h3>न्यूनतम शुल्क में बेहतर शिक्षा</h3>
+                    <p>गुणवत्तापूर्ण शिक्षा को सभी के लिए सुलभ बनाना हमारा लक्ष्य है।</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon"><i class="fas fa-chalkboard-teacher"></i></div>
+                    <h3>अनुभवी शिक्षकों द्वारा अध्यापन</h3>
+                    <p>हमारे सभी शिक्षक विषय-विशेषज्ञ हैं और वर्षों का अनुभव रखते हैं।</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon"><i class="fas fa-book-open"></i></div>
+                    <h3>नोट्स सुविधा + साप्ताहिक टेस्ट</h3>
+                    <p>हर विषय के लिए विस्तृत नोट्स और साप्ताहिक टेस्ट से तैयारी मजबूत करें।</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon"><i class="fas fa-calculator"></i></div>
+                    <h3>गणित व अंग्रेजी की स्पेशल कक्षाएँ</h3>
+                    <p>कठिन विषयों को आसान बनाने के लिए विशेष कक्षाओं का आयोजन।</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon"><i class="fas fa-users-cog"></i></div>
+                    <h3>सभी विषय के अलग-अलग शिक्षक</h3>
+                    <p>प्रत्येक विषय के लिए समर्पित और विशेषज्ञ शिक्षक।</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon"><i class="fas fa-globe-asia"></i></div>
+                    <h3>MP & CBSE Board की तैयारी</h3>
+                    <p>दोनों बोर्ड्स के पैटर्न पर विशेष फोकस और प्रशिक्षण।</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== DIRECTORS / TEAM ===== -->
+    <section class="directors" id="directors">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-badge" style="background:rgba(245,158,11,0.2);color:var(--accent);">Our Team</div>
+                <h2 class="section-title">हमारे <span>निदेशक</span></h2>
+                <p class="section-subtitle">
+                    हमारे अनुभवी और समर्पित शिक्षकों की टीम आपकी सफलता की गारंटी है।
+                </p>
+            </div>
+
+            <div class="directors-grid">
+                <div class="director-card">
+                    <div class="avatar"><i class="fas fa-user-tie"></i></div>
+                    <h3>Bhagwan Sir</h3>
+                    <div class="qualification">B.Sc., M.Sc.(Maths), B.Ed.</div>
+                    <p style="margin-top:8px;font-size:0.9rem;opacity:0.8;">Founder & Director</p>
+                    <div class="phone">
+                        <a href="tel:7509400047"><i class="fas fa-phone"></i> 7509400047</a>
+                        <a href="tel:9479835009"><i class="fas fa-phone"></i> 9479835009</a>
+                    </div>
+                </div>
+
+                <div class="director-card">
+                    <div class="avatar"><i class="fas fa-user-graduate"></i></div>
+                    <h3>Rahul Sir</h3>
+                    <div class="qualification">B.Sc., MA (Eng.), B.Ed.</div>
+                    <p style="margin-top:8px;font-size:0.9rem;opacity:0.8;">Director</p>
+                    <div class="phone">
+                        <a href="tel:7566754188"><i class="fas fa-phone"></i> 7566754188</a>
+                    </div>
+                </div>
+
+                <div class="director-card">
+                    <div class="avatar"><i class="fas fa-users"></i></div>
+                    <h3>Super-30 Teacher's Team</h3>
+                    <div class="qualification">Highly Experienced Faculty</div>
+                    <p style="margin-top:8px;font-size:0.9rem;opacity:0.8;">समर्पित शिक्षकों की टीम</p>
+                    <div style="margin-top:12px;display:flex;flex-wrap:wrap;gap:8px;justify-content:center;">
+                        <span style="background:rgba(255,255,255,0.08);padding:4px 14px;border-radius:50px;font-size:0.75rem;">Maths</span>
+                        <span style="background:rgba(255,255,255,0.08);padding:4px 14px;border-radius:50px;font-size:0.75rem;">English</span>
+                        <span style="background:rgba(255,255,255,0.08);padding:4px 14px;border-radius:50px;font-size:0.75rem;">Science</span>
+                        <span style="background:rgba(255,255,255,0.08);padding:4px 14px;border-radius:50px;font-size:0.75rem;">Hindi</span>
+                        <span style="background:rgba(255,255,255,0.08);padding:4px 14px;border-radius:50px;font-size:0.75rem;">S.St.</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <div class="section-badge">Contact Us</div>
+                    <h2>आज ही <span>संपर्क करें</span></h2>
+                    <p>
+                        क्या आप सफलता की ओर कदम बढ़ाना चाहते हैं? SUPER-30 कोचिंग में प्रवेश लें
+                        और अपने सपनों को साकार करें। सीमित सीटें, जल्दी करें!
+                    </p>
+
+                    <div class="contact-detail">
+                        <div class="icon"><i class="fas fa-map-marker-alt"></i></div>
+                        <div class="text">
+                            <h4>पता (Address)</h4>
+                            <p>देवनारायण कॉलोनी, मानस मेडिकल के सामने वाली गली, जीरापुर</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-detail">
+                        <div class="icon"><i class="fas fa-phone-alt"></i></div>
+                        <div class="text">
+                            <h4>कॉल करें (Call Us)</h4>
+                            <p>
+                                <strong>Bhagwan Sir:</strong> 7509400047, 9479835009<br />
+                                <strong>Rahul Sir:</strong> 7566754188
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="contact-detail">
+                        <div class="icon"><i class="fas fa-clock"></i></div>
+                        <div class="text">
+                            <h4>कक्षा समय (Class Timings)</h4>
+                            <p>सुबह 7:00 AM – 12:00 PM • दोपहर 3:00 PM – 7:00 PM</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-social">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                        <a href="#" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+
+                <div class="contact-form">
+                    <h3><i class="fas fa-paper-plane" style="color:var(--secondary);margin-right:8px;"></i> प्रवेश फॉर्म</h3>
+                    <p>नीचे दिए गए फॉर्म को भरें, हम जल्द ही आपसे संपर्क करेंगे।</p>
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label for="fullName">पूरा नाम (Full Name)</label>
+                            <input type="text" id="fullName" placeholder="अपना पूरा नाम दर्ज करें" required />
+                        </div>
+                        <div class="form-group">
+                            <label for="email">ईमेल (Email)</label>
+                            <input type="email" id="email" placeholder="ईमेल दर्ज करें" required />
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">मोबाइल नंबर</label>
+                            <input type="tel" id="phone" placeholder="मोबाइल नंबर दर्ज करें" required />
+                        </div>
+                        <div class="form-group">
+                            <label for="message">संदेश (Message)</label>
+                            <textarea id="message" placeholder="आपका संदेश यहाँ लिखें... (जैसे: कक्षा, माध्यम)" required></textarea>
+                        </div>
+                        <button type="submit" class="btn-primary">
+                            <i class="fas fa-paper-plane" style="margin-right:8px;"></i> भेजें (Send)
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <h3>SUPER-30 <span>Coaching</span></h3>
+                    <p>
+                        Zirapur दक्षेत्र में लगातार 7 वर्षों से शत् प्रतिशत परीक्षा परिणाम देने वाली कोचिंग।
+                        कक्षा 8वीं से 12वीं तक सभी विषय (हिंदी व अंग्रेजी माध्यम) • MP & CBSE Board
+                    </p>
+                    <div style="margin-top:16px;display:flex;gap:12px;">
+                        <a href="#" style="color:rgba(255,255,255,0.5);transition:var(--transition);"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" style="color:rgba(255,255,255,0.5);transition:var(--transition);"><i class="fab fa-instagram"></i></a>
+                        <a href="#" style="color:rgba(255,255,255,0.5);transition:var(--transition);"><i class="fab fa-youtube"></i></a>
+                        <a href="#" style="color:rgba(255,255,255,0.5);transition:var(--transition);"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div>
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#toppers">Toppers</a></li>
+                        <li><a href="#features">Features</a></li>
+                        <li><a href="#directors">Team</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Classes</h4>
+                    <ul>
+                        <li><a href="#features">Class 8th - 10th</a></li>
+                        <li><a href="#features">Class 11th - 12th</a></li>
+                        <li><a href="#features">MP Board</a></li>
+                        <li><a href="#features">CBSE Board</a></li>
+                        <li><a href="#features">Hindi & English Medium</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Contact</h4>
+                    <ul>
+                        <li><i class="fas fa-phone" style="width:20px;color:var(--secondary);"></i> 7509400047</li>
+                        <li><i class="fas fa-phone" style="width:20px;color:var(--secondary);"></i> 7566754188</li>
+                        <li><i class="fas fa-map-marker-alt" style="width:20px;color:var(--secondary);"></i> देवनारायण कॉलोनी, जीरापुर</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                &copy; 2026 <span>SUPER-30 COACHING CLASSES</span>, Zirapur. All rights reserved.
+                <br style="display:block;margin-top:4px;" />
+                Designed with <i class="fas fa-heart" style="color:var(--secondary);"></i> for educational excellence.
+            </div>
+        </div>
+    </footer>
+
+    <!-- ===== FLOATING WHATSAPP ===== -->
+    <a href="https://wa.me/917509400047?text=Hi%2C%20I%20want%20to%20enroll%20for%20SUPER-30%20Coaching%20Classes." target="_blank" class="whatsapp-float" aria-label="Chat on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- ===== JAVASCRIPT ===== -->
+    <script>
+        // ---- Toppers Data ----
+        const toppersData = [
+            { name: "Krishnapal Dangi", percent: "98.4", tag: "State Topper (Maths-100)" },
+            { name: "Shailendra Agrawal", percent: "97", tag: "Maths-100" },
+            { name: "Pawan Dangi", percent: "94", tag: "Maths-100 (Hindi Med.)" },
+            { name: "Bhanupratap", percent: "94", tag: "" },
+            { name: "Hariom Dangi", percent: "94", tag: "" },
+            { name: "Reena Panwar", percent: "93.4", tag: "" },
+            { name: "Laxmi Dangi", percent: "92.2", tag: "" },
+            { name: "Vikas Dangi", percent: "91.4", tag: "" },
+            { name: "Niranjan Dangi", percent: "91", tag: "" },
+            { name: "Harsh Jaiswal", percent: "91", tag: "" },
+            { name: "Bhagwan Dangi", percent: "89.2", tag: "" },
+            { name: "Alshifa Bee", percent: "89", tag: "" },
+            { name: "Ishwar Dangi", percent: "87.4", tag: "" },
+            { name: "Shubham Dangi", percent: "85", tag: "" },
+            { name: "Hariom Kirar", percent: "85", tag: "" },
+            { name: "Krishnagopal", percent: "85", tag: "" },
+            { name: "Deepika Dangi", percent: "84.2", tag: "" },
+            { name: "Vasu Sen", percent: "84", tag: "" },
+            { name: "Manish Gurjar", percent: "84", tag: "" },
+            { name: "Palak Sahu", percent: "84", tag: "" },
+            { name: "Lakhan Dangi", percent: "84", tag: "" },
+            { name: "Kamal Dangi", percent: "83.2", tag: "" },
+            { name: "Nilesh Dangi", percent: "82.2", tag: "" },
+            { name: "Sachin Dangi", percent: "82", tag: "" },
+            { name: "Sandhiya Malviya", percent: "82", tag: "" },
+            { name: "Dharmendra Dangi", percent: "82", tag: "" },
+            { name: "Kalusingh Dangi", percent: "81", tag: "" },
+            { name: "Arpit Dangi", percent: "80", tag: "" },
+            { name: "Dipendra Parihar", percent: "80", tag: "" },
+            { name: "Shubham Sen", percent: "80", tag: "" }
+        ];
+
+        // ---- Render Toppers ----
+        const topperGrid = document.getElementById('topperGrid');
+
+        toppersData.forEach((item, index) => {
+            const card = document.createElement('div');
+            card.className = 'topper-card';
+            if (index === 0) card.classList.add('gold');
+            if (index === 1) card.classList.add('silver');
+
+            card.innerHTML = `
+                <div class="percent">${item.percent}<small>%</small></div>
+                <div class="name">${item.name}</div>
+                ${item.tag ? `<div class="tag">${item.tag}</div>` : ''}
+            `;
+            topperGrid.appendChild(card);
+        });
+
+        // ---- Navbar scroll effect ----
+        const navbar = document.getElementById('navbar');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 80) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+        });
+
+        // ---- Mobile Hamburger ----
+        const hamburger = document.getElementById('hamburger');
+        const navLinks = document.getElementById('navLinks');
+
+        hamburger.addEventListener('click', () => {
+            hamburger.classList.toggle('active');
+            navLinks.classList.toggle('open');
+        });
+
+        document.querySelectorAll('.nav-links a').forEach(link => {
+            link.addEventListener('click', () => {
+                hamburger.classList.remove('active');
+                navLinks.classList.remove('open');
+            });
+        });
+
+        // ---- Active nav link highlighting ----
+        const sections = document.querySelectorAll('section[id]');
+        const navLinkItems = document.querySelectorAll('.nav-links a');
+
+        window.addEventListener('scroll', () => {
+            let current = '';
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop - 120;
+                if (window.scrollY >= sectionTop) {
+                    current = section.getAttribute('id');
+                }
+            });
+
+            navLinkItems.forEach(link => {
+                link.classList.remove('active');
+                if (link.getAttribute('href') === '#' + current) {
+                    link.classList.add('active');
+                }
+            });
+        });
+
+        // ---- Contact Form (WhatsApp redirect) ----
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+
+            const name = document.getElementById('fullName').value.trim();
+            const email = document.getElementById('email').value.trim();
+            const phone = document.getElementById('phone').value.trim();
+            const message = document.getElementById('message').value.trim();
+
+            if (!name || !email || !phone || !message) {
+                alert('कृपया सभी फ़ील्ड भरें। Please fill all fields.');
+                return;
+            }
+
+            const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+            if (!emailPattern.test(email)) {
+                alert('कृपया सही ईमेल दर्ज करें। Please enter a valid email.');
+                return;
+            }
+
+            const whatsappMsg =
+                `Hello SUPER-30 Coaching,%0A%0A*Enquiry from Website*%0A*Name:* ${name}%0A*Email:* ${email}%0A*Phone:* ${phone}%0A*Message:* ${message}%0A%0AThanks!`;
+
+            window.open(`https://wa.me/917509400047?text=${whatsappMsg}`, '_blank');
+
+            this.reset();
+            alert('✅ आपका संदेश भेज दिया गया है! हम जल्द ही संपर्क करेंगे।');
+        });
+
+        // ---- Scroll Reveal Animation ----
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.topper-card, .feature-card, .director-card, .about-grid, .contact-grid, .hero-card')
+            .forEach(el => {
+                el.style.opacity = '0';
+                el.style.transform = 'translateY(30px)';
+                el.style.transition = 'all 0.7s ease-out';
+                observer.observe(el);
+            });
+    </script>
+</body>
+</html>
